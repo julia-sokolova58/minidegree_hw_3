@@ -1,0 +1,1 @@
+# minidegree_hw_3
